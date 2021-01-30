@@ -1,1 +1,1 @@
-Welcome to the pinspo wiki!
+# Welcome to the pinspo wiki!
