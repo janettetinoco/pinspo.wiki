@@ -1,4 +1,4 @@
-# Welcome to the Pinspo wiki!
+# MVP List
 
 Pinspo is a clone of the well known virtual vision board and visuals search engine, Pintererst.
 
