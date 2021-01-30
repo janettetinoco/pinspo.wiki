@@ -1,21 +1,20 @@
-#Welcome to the Pinspo wiki!
+# Welcome to the Pinspo wiki!
 
 Pinspo is a clone of the well known virtual vision board and visuals search engine, Pintererst.
 
-###1. Hosting on Heroku
 
-###1. Profile
+### 1. Hosting on Heroku
 
-###1. Boards and Pins
+### 1. Profile
 
-###4. Follows
+### 1. Boards and Pins
 
-###5. Discover feed on home page
+### 1. Follows
 
-
-
+### 1. Discover feed on home page
 
 
-####Bonus: notifications
-####Bonus: private boards
-####Bonus: likes
+
+Bonus: notifications
+Bonus: private boards
+Bonus: likes
