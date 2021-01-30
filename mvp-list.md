@@ -38,6 +38,8 @@ Pinspo is a clone of the well known virtual vision board and visuals search engi
 ### 1. Search Pins
 * Header includes search bar for pins and users
 
+### 1. Production README
+
 Bonus: notifications
 Bonus: private boards
 Bonus: likes
