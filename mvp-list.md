@@ -40,6 +40,4 @@ Pinspo is a clone of the well known virtual vision board and visuals search engi
 
 ### 9. Production README
 
-Bonus: notifications
-Bonus: private boards
-Bonus: likes
+Bonus: notifications, private boards, likes
