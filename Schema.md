@@ -46,3 +46,20 @@
 | id          	| integer   	| not null, primary key          	|
 | pin_id      	| string    	| not null, indexed, foreign_key 	|
 | author_id   	| string    	| not null, indexed, foreign key 	|
+
+
+## People Follows
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| id          	| integer   	| not null, primary key          	|
+| title       	| string    	| not null, indexed              	|
+| description 	| string    	|                                	|
+| link        	| string    	|                                	|
+| author_id   	| string    	| not null, indexed, foreign key 	|
+
+## Board Follows
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| id          	| integer   	| not null, primary key          	|
+| user_id     	| integer   	| not null, indexed, foreign key 	|
+| board_id    	| integer   	| not null, indexed, foreign key 	|
