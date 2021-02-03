@@ -43,7 +43,7 @@
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
 | pin_id      	| string    	| not null, indexed, foreign_key 	|
-| author_id   	| string    	| not null, indexed, foreign key 	|
+| board_id   	| string    	| not null, indexed, foreign key 	|
 
 
 ## People Follows
