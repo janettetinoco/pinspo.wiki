@@ -3,4 +3,4 @@
 * [Schema](https://github.com/janettetinoco/pinspo/wiki/Schema)
 * [Sample State](https://github.com/janettetinoco/pinspo/wiki/Schema)
 * [Frontend Routes](https://github.com/janettetinoco/pinspo/wiki/Frontend-Routes)
-* [Backend Routes](https://github.com/janettetinoco/pinspo/wiki/Schema)
+* [Backend Routes](https://github.com/janettetinoco/pinspo/wiki/Backend-Routes)
