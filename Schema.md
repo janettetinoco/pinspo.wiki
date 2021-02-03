@@ -50,10 +50,8 @@
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
-| title       	| string    	| not null, indexed              	|
-| description 	| string    	|                                	|
-| link        	| string    	|                                	|
-| author_id   	| string    	| not null, indexed, foreign key 	|
+| follower_id   | integer    	| not null, indexed, foreign key       	|
+| followed_id   | integer    	| not null, indexed, foreign key 	|
 
 ## Board Follows
 | column name 	| data type 	| details                        	|
