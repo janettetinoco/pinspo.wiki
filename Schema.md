@@ -1,4 +1,4 @@
-## Users
+```## users
 | column name     	| data type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
 | id              	| integer   	| not null, primary key     	|
@@ -9,7 +9,7 @@
 | session_token   	| string    	| not null, indexed, unique 	|
 
 
-## Pins
+## pins
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
@@ -18,9 +18,11 @@
 | link        	| string    	|                                	|
 | author_id   	| string    	| not null, indexed, foreign key 	|
 
+* author_id references users as belongs_to user
 
 
-## Boards
+
+## boards
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
@@ -28,34 +30,51 @@
 | description 	| string    	|                                	|
 | author_id   	| string    	| not null, indexed, foreign key 	|
 
+* author_id references users as belongs_to user
 
-## Comments
+## comments
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
 | content     	| string    	| not null                       	|
-| pin_id      	| string    	| not null, indexed, foreign_key 	|
-| author_id   	| string    	| not null, indexed, foreign key 	|
+| pin_id      	| integer    	| not null, indexed, foreign_key 	|
+| author_id   	| integer   	| not null, indexed, foreign key 	|
+
+* author_id references users as belongs_to user
+* pin_id references pins as belongs_to pin
 
 
-## Board Pins
+
+
+## board_pins
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
-| pin_id      	| string    	| not null, indexed, foreign_key 	|
-| board_id   	| string    	| not null, indexed, foreign key 	|
+| pin_id      	| integer    	| not null, indexed, foreign_key 	|
+| board_id   	| integer    	| not null, indexed, foreign key 	|
+
+* board_id references boards
+* pin_id references pins
 
 
-## People Follows
+
+## user_follows
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
 | follower_id   | integer    	| not null, indexed, foreign key       	|
 | followed_id   | integer    	| not null, indexed, foreign key 	|
 
-## Board Follows
+* follower_id references users
+* followed_id references users
+
+## board_follows
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
 | user_id     	| integer   	| not null, indexed, foreign key 	|
 | board_id    	| integer   	| not null, indexed, foreign key 	|
+
+* user_id references users
+* pin_id references pins
+```
