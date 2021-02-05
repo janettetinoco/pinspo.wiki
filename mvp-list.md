@@ -8,20 +8,20 @@ Pinspo is a clone of the well known virtual vision board and visuals search engi
 ### 2. Create new account, login, guest/demo login(2/8/20121, 1.5 day)
 * Users can sign up, sign in, and log out
 * Users can try the site using a demo login
-* Users can't post, pin, follow, or create a board without logging ing
+* Users can't access certain features without logging in
 
 ### 3. Profile(2/9/2021, 1.5 days)
-* Users can view other users' profiles
 * Display Name, Username, follows, and boards
 * Can create follow through buttons on user's profile
-* Display Boards with thumbnail, title, and number of pins
 
 
-### 4. Boards and Pins(2/11/2021, 2 days)
+### 4. Boards(2/11/2021, 1 day)
 * Boards display title, creator, number of followers, and a share button
-* Pins display image, caption, and source link(if provided)
-* Hover over pins display buttons for save, link, send
+
 * Save pins to a board by choosing one of the current user's boards or create a new board.
+
+### 5. Pins(2/12/2021, 1 day)
+* 
 
 ### 5. Pin Profiles(2/13/2021, 1 day)
 * Displays image, send options, link, save with boards dropdown, comments
