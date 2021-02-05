@@ -1,4 +1,4 @@
-## users
+## `users`
 | column name     	| data type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
 | `id`              	| integer   	| not null, primary key     	|
@@ -9,7 +9,7 @@
 | `session_token`   	| string    	| not null, indexed, unique 	|
 
 
-## pins
+## `pins`
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | `id`          | integer   	| not null, primary key          	|
@@ -22,7 +22,7 @@
 
 
 
-## boards
+## `boards`
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | `id`          | integer   	| not null, primary key          	|
@@ -32,7 +32,7 @@
 
 * author_id references users as belongs_to user
 
-## comments
+## `comments`
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | `id`          | integer   	| not null, primary key          	|
@@ -46,7 +46,7 @@
 
 
 
-## board_pins
+## `board_pins`
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | `id`          | integer   	| not null, primary key          	|
@@ -58,7 +58,7 @@
 
 
 
-## user_follows
+## `user_follows`
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | `id`          | integer   	| not null, primary key          	|
@@ -68,7 +68,7 @@
 * follower_id references users
 * followed_id references users
 
-## board_follows
+## `board_follows`
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | `id`          | integer   	| not null, primary key          	|
