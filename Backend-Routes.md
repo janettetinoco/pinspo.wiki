@@ -14,7 +14,7 @@
 * `PATCH /api/pins/:id` - edit a pin
 * `GET /api/pins` - returns relevant pins (filtered by data/params)
 
-### `boards
+### `boards`
 * `GET /api/boards` - returns all user's boards
 * `GET /api/boards/:id` - returns a board
 * `POST /api/boards` - creates a board
