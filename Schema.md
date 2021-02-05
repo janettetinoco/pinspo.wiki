@@ -16,7 +16,7 @@
 | `title`       | string    	| not null, indexed              	|
 | `description` | string    	|                                	|
 | `link`        | string    	|                                	|
-| `author_id`   | string    	| not null, indexed, foreign key 	|
+| `author_id`   | integer    	| not null, indexed, foreign key 	|
 
 * `author_id` references `users` as belongs_to user
 
@@ -28,7 +28,7 @@
 | `id`          | integer   	| not null, primary key          	|
 | `title`       | string    	| not null, indexed              	|
 | `description` | string    	|                                	|
-| `author_id`   | string    	| not null, indexed, foreign key 	|
+| `author_id`   | integer    	| not null, indexed, foreign key 	|
 
 * `author_id` references `users` as belongs_to user
 
