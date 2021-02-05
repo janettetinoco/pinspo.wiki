@@ -23,11 +23,11 @@
 
 ### Board Follows
 * POST /api/board_follows - follow a board
-* DELETE /api/board_follows - unfollow a board
+* DELETE /api/board_follows/:id - unfollow a board
 
 ### User Follows
 * POST /api/user_follows - follow a board
-* DELETE /api/user_follows - unfollow a board
+* DELETE /api/user_follows/:id - unfollow a board
 
 ### Session
 * POST /api/session - log in
