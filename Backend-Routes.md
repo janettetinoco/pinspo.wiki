@@ -1,3 +1,9 @@
+## HTML
+* GET / StaticPagesController#root
+
+***
+
+## API Endpoints
 ### Users
 * GET /api/users - returns the user information for the User Search feature
 * POST /api/users - sign up
@@ -9,8 +15,8 @@
 * GET /api/pins - returns relevant pins (filtered by data/params)
 
 ### Boards
-* GET /api/users/:user_id/boards - returns all user's boards
-* GET /api/users/:user_id/boards/:id- returns a board
+* GET /api/boards - returns all user's boards
+* GET /api/boards/:id- returns a board
 * POST /api/boards - creates a board
 * PATCH /api/boards/:id - edit a board
 * DELETE /api/boards/:id - remove a board
