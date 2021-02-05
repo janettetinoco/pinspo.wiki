@@ -14,30 +14,34 @@ Pinspo is a clone of the well known virtual vision board and visuals search engi
 * Display Name, Username, follows, and boards
 * Can create follow through buttons on user's profile
 
-
 ### 4. Boards(2/11/2021, 1 day)
-* Boards display title, creator, number of followers, and a share button
-
-* Save pins to a board by choosing one of the current user's boards or create a new board.
+* Logged in user can create, edit, delete a board
+* logged in users can view a board
+* Can display all board
 
 ### 5. Pins(2/12/2021, 1 day)
-* 
+* Logged in users can create, edit, delete a pin
+* Logged in users can see suggested pins
+* Logged in users can connect a pin to their boards
 
-### 5. Pin Profiles(2/13/2021, 1 day)
+### 6. Pin Profiles(2/13/2021, 1 day)
 * Displays image, send options, link, save with boards dropdown, comments
 * Links to last pinned user and their board
 * Displays related pins
 
-### 6. Follows(2/14/2021, 2 days)
-* Logged in users can follow and unfollow boards and other users
-* Users can access their follows through their profile and can also access their board follows through the header
+### 7. User Follows(2/14/2021, 1 day)
+* Logged in users can follow and unfollow other users
+* Users can access their user follows through their profile
+* Users can access their board follows through the header
 
-### 7. Discover feed on home page(2/16/2021, 2 days)
+### 8. Board Follows(2/15/2021, 1 day)
+* Logged in users can follow and unfollow other user's boards
+* Users can access their board follows through the header
+
+### 9. Discover feed on home page(2/16/2021, 2 days)
 * Display other pins that are not currently pinned by the current user.
 
-### 8. Search Pins(2/18/2021, 1 day)
+### 10. Search Pins(2/18/2021, 1 day)
 * Header includes search bar for pins and users
 
-### 9. Production README(2/19/2021, 0.5 days)
-
-Bonus: notifications, private boards, likes
+### 11. Production README(2/19/2021, 0.5 days)
