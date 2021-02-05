@@ -18,7 +18,7 @@
 | `link`        | string    	|                                	|
 | `author_id`   | string    	| not null, indexed, foreign key 	|
 
-* author_id references users as belongs_to user
+* `author_id` references `users` as belongs_to user
 
 
 
@@ -30,7 +30,7 @@
 | `description` | string    	|                                	|
 | `author_id`   | string    	| not null, indexed, foreign key 	|
 
-* author_id references users as belongs_to user
+* `author_id` references `users` as belongs_to user
 
 ## `comments`
 | column name 	| data type 	| details                        	|
@@ -40,8 +40,8 @@
 | `pin_id`      | integer    	| not null, indexed, foreign_key 	|
 | `author_id`   | integer   	| not null, indexed, foreign key 	|
 
-* author_id references users as belongs_to user
-* pin_id references pins as belongs_to pin
+* `author_id` references `users` as belongs_to user
+* `pin_id` references `pins` as belongs_to pin
 
 
 
@@ -53,8 +53,8 @@
 | `pin_id`      | integer    	| not null, indexed, foreign_key 	|
 | `board_id`   	| integer    	| not null, indexed, foreign key 	|
 
-* board_id references boards
-* pin_id references pins
+* `board_id` references `boards`
+* `pin_id` references `pins`
 
 
 
@@ -65,8 +65,8 @@
 | `follower_id` | integer    	| not null, indexed, foreign key       	|
 | `followed_id` | integer    	| not null, indexed, foreign key 	|
 
-* follower_id references users
-* followed_id references users
+* `follower_id` references `users`
+* `followed_id` references `users`
 
 ## `board_follows`
 | column name 	| data type 	| details                        	|
@@ -75,5 +75,5 @@
 | `user_id`     | integer   	| not null, indexed, foreign key 	|
 | `board_id`    | integer   	| not null, indexed, foreign key 	|
 
-* user_id references users
-* pin_id references pins
+* `user_id` references `users`
+* `pin_id` references `pins`
