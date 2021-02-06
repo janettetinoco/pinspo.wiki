@@ -26,8 +26,8 @@
 * `DELETE /api/board_follows/:id` - unfollow a board
 
 ### `user_follows`
-* `POST /api/user_follows` - follow a board
-* `DELETE /api/user_follows/:id` - unfollow a board
+* `POST /api/user_follows` - follow a user
+* `DELETE /api/user_follows/:id` - unfollow a user
 
 ### `session`
 * `POST /api/session` - log in
