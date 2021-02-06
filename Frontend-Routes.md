@@ -15,7 +15,6 @@
 + `/pins`
   + `PinIndex`
 + `/boards/:boardId`
-  + `PinsShow`
+  + `PinsIndex`
   + `/boards/:boardId/edit`
-    + `BoardForm
-`
+    + `BoardForm`
