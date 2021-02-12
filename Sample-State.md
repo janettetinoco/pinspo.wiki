@@ -113,4 +113,4 @@ errors: {
   boardErrors: ["Board title cannot be blank"],
   pinErrors: ["Pin title cannot be blank"],
 }
-}```
+}
