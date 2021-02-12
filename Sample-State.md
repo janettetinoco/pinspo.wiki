@@ -25,7 +25,7 @@ entities: {
             beginners-2.jpg'
       authorId: 3,
     }
-  }
+  },
   boards: {
     1: {
       id: 1,
@@ -39,7 +39,7 @@ entities: {
       description:'starting a garden',
       authorId: 3,
     }
-  }
+  },
   comments: {
     1: {
       id: 1,
@@ -53,7 +53,7 @@ entities: {
       pinId: 6,
       authorId: 3,
     }
-  }
+  },
   boardPins: {
     1: {
       id: 1,
@@ -65,7 +65,7 @@ entities: {
       pinId: 2,
       boardId: 2,
     }
-  }
+  },
   userFollowers: {
     1: {
       id: 1,
@@ -77,7 +77,7 @@ entities: {
       followerId: 6,
       followedId: 3,
     }
-  }
+  },
   followingUsers: {
     1: {
       id: 1,
@@ -89,7 +89,7 @@ entities: {
       followerId: 3,
       followedId: 1,
     }
-  }
+  },
   followingBoards: {
     1: {
       id: 1,
